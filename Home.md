@@ -7,7 +7,7 @@
 - Minecraft: Silal
 <br>
 <br>
-## Commands:
+## Commands
 A list of all existent commands.
 
 **/sr** - is used fo rank management and configuration! <br>
@@ -23,7 +23,7 @@ A list of all existent commands.
 **/rank {playerName} set {rank}** - is used to set the rank of a player
 <br>
 <br>
-## Config:
+## Config
 A guide how to write the config.json!
 
 **DefaultConfig:** <br>
@@ -65,7 +65,7 @@ Is a value wich u can see above a players head and in the tablist between the Ra
 is a value if u want the rank in tab and above a players head.
 <br>
 <br>
-## Permissions:
+## Permissions
 A list of all existent permissions.
 
 **simpleranks.config** <br>
