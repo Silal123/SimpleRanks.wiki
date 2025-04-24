@@ -8,7 +8,9 @@
 ## Commands
 A list of all existent commands.
 
-**/sr** - is used fo rank management and configuration! <br>
+**/sr** - opens the gui if you have permission <br>
+**/sr help** - show help menu <br>
+**/sr gui** - opens the gui <br> 
 **/sr rank create {name} {color}** - is used for rank creation! <br>
 **/sr rank delete {name}** - is used to delete Ranks <br>
 **/sr rank info {name}** - is used to collect the Informations of a rank <br>
@@ -19,6 +21,7 @@ A list of all existent commands.
 
 **/rank {playerName} get** - is used to get the rank of a player
 **/rank {playerName} set {rank}** - is used to set the rank of a player
+^ Optional {timer} if enabled
 <br>
 <br>
 ## Config
