@@ -4,7 +4,7 @@
 - Twitch: https://www.twitch.tv/ytsilal
 - Minecraft: Silal
 
-## Features:
+## Features
 - create custom ranks
 - assign ranks to players
 - custom chat format for messages
@@ -109,7 +109,7 @@ When you have this permission you can use the /sr rank modify {rank}
 **simpleranks.rank.info** <br>
 When you have this permission you can use the /sr rank info {rank} command to get info about a rank
 
-## Examples:
+## Examples
 **Tablist:**
 <br>
 ![](https://github.com/Silal123/SimpleRanks/blob/master/docs/assets/tablist1.png?raw=true)
