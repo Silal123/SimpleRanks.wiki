@@ -1,8 +1,7 @@
 **If you need help contact me on my socials:**
 - Discord: silal
-- Instagram: ytsilal_twitch
-- Twitch: https://www.twitch.tv/ytsilal
 - Minecraft: Silal
+- Stats: https://bstats.org/plugin/bukkit/SimpleRanks
 
 ## Features
 - create custom ranks
