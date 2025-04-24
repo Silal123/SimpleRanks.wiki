@@ -1,5 +1,3 @@
-# SimpleRanks Wiki
-
 **If you need help contact me on my socials:**
 - Discord: silal
 - Instagram: ytsilal_twitch
