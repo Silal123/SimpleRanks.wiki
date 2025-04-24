@@ -27,13 +27,19 @@ A guide how to write the config.json!
 **DefaultConfig:** <br>
 <pre>
 {
-  "defaultRank": "Player",
-  "rankTimer": true,
+  "defaultRank": "Player", //Name of the default Rank
+  "defaultGroup": "Default", //Name of the default Group every Rank gets assignerd
+  "rankTimer": false, //If the rank timer is enabled (/rank <name> set <rank> <timer>) <- this timer option
   "rank": {
-    "chatFormat": "{rank_color}{rank_dpname} \u00268»\u00267 {player_name}\u00268:\u00267 {message}",
-    "chatRank": true,
-    "teamSeparator": "»",
-    "teamRank": true
+    "chatFormat": "%rank_color%%rank_dpname% \u00268»\u0026f %player_name%\u00268:\u00267 %message% ", //Format of the chat messages
+    "chatRank": true, //If the chat format is enabled
+    "teamSeparator": "§7»", //The seperator in the tablist between the rank and name
+    "teamRank": true, //If the rank in tab list is enabled
+    "teamRankPlayerNameColor": "f", //The color of the playername in tablist
+    "quitMessage": true, //It the quit message is enabled
+    "quitMessageFormat": "\u0026c- %rank_color%%player_name% ", //Format of quit message
+    "joinMessage": true, //If the join message is enabled
+    "joinMessageFormat": "\u0026a+ %rank_color%%player_name% " //Format of the join message
   }
 }
 </pre>
