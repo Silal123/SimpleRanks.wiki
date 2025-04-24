@@ -1,4 +1,3 @@
-## Commands:
 A list of all existent commands.
 
 **/sr** - is used fo rank management and configuration! <br>
