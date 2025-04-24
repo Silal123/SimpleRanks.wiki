@@ -3,8 +3,15 @@
 - Instagram: ytsilal_twitch
 - Twitch: https://www.twitch.tv/ytsilal
 - Minecraft: Silal
-<br>
-<br>
+
+## Features:
+- create custom ranks
+- assign ranks to players
+- custom chat format for messages
+- create custom join or quit messages
+- assign ranks to groups with permissions
+- PlaceholderAPI support
+
 ## Commands
 A list of all existent commands.
 
@@ -101,3 +108,25 @@ When you have this permission you can use the /sr rank modify {rank}
 
 **simpleranks.rank.info** <br>
 When you have this permission you can use the /sr rank info {rank} command to get info about a rank
+
+## Examples:
+**Tablist:**
+<br>
+![](https://github.com/Silal123/SimpleRanks/blob/master/docs/assets/tablist1.png?raw=true)
+
+**Chat:**
+<br>
+![](https://github.com/Silal123/SimpleRanks/blob/master/docs/assets/chat1.png?raw=true)
+<br>
+![](https://github.com/Silal123/SimpleRanks/blob/master/docs/assets/chat2.png?raw=true)
+<br>
+
+**Gui:**
+<br>
+![](https://github.com/Silal123/SimpleRanks/blob/master/docs/assets/gui1.png?raw=true)
+<br>
+![](https://github.com/Silal123/SimpleRanks/blob/master/docs/assets/gui2.png?raw=true)
+<br>
+![](https://github.com/Silal123/SimpleRanks/blob/master/docs/assets/gui3.png?raw=true)
+<br>
+![](https://github.com/Silal123/SimpleRanks/blob/master/docs/assets/gui4.png?raw=true)
