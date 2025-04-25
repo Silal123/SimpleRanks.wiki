@@ -28,7 +28,7 @@ A list of all existent commands.
 **/broadcast {rank} {message}** - to broadcast a message to a specific rank
 
 **/rank {playerName} get** - is used to get the rank of a player <br>
-**/rank {playerName} set {rank}** - is used to set the rank of a player
+**/rank {playerName} set {rank}** - is used to set the rank of a player <br>
 ^ Optional {timer} if enabled
 <br>
 <br>
