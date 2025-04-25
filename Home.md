@@ -107,6 +107,26 @@ When you have this permission you can use the /sr rank modify {rank}
 
 **simpleranks.rank.info** <br>
 When you have this permission you can use the /sr rank info {rank} command to get info about a rank
+## Api
+Example api code:
+<pre>
+public final class Simplerankstest extends JavaPlugin {
+
+    @Override
+    public void onEnable() {
+        RankAPI api = SimpleAPI.getApi(); // Get the api
+
+        Player p = Bukkit.getPlayerExact("Silal");
+        PlayerConfiguration config = api.getPlayer(p);
+        p.sendMessage(config.getRank().color() + config.getRank().displayName());
+    }
+
+    @Override
+    public void onDisable() {
+        // Plugin shutdown logic
+    }
+}
+</pre>
 
 ## Examples
 **Tablist:**
