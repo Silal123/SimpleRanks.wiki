@@ -25,6 +25,8 @@ A list of all existent commands.
 **/sr rank modify {key} {value}** - is used for further rank Modification <br>
 **/sr config {key} {value}** - is used for Default configurations <br>
 
+**/broadcast {rank} {message}** - to broadcast a message to a specific rank
+
 **/rank {playerName} get** - is used to get the rank of a player
 **/rank {playerName} set {rank}** - is used to set the rank of a player
 ^ Optional {timer} if enabled
